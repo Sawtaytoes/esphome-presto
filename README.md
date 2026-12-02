@@ -2,7 +2,8 @@
 
 An external ESPHome component for the Pimoroni Presto: RP2350, ST7701 display,
 capacitive touch, backlight and seven rear RGB LEDs. The board uses ESPHome's
-native Wi-Fi, encrypted API and OTA updates. Tested with ESPHome 2026.9.1.
+native Wi-Fi, encrypted API and OTA updates. Tested with ESPHome 2026.9.1; CI compiles
+every example on ESPHome 2026.9.1 and 2026.11.0.
 
 The display uses a native **480×480 RGB565 canvas** and PSRAM framebuffers.
 The paced XIP streaming FIFO fetches rows ahead into SRAM buffers; pixel and
